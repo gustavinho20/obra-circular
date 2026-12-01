@@ -24,13 +24,14 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="pt-BR"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <head>
-        {/* Fonte global de ícones no App Router */}
-        {/* eslint-disable-next-line @next/next/no-page-custom-font */}
-        <link
-          rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&display=block"        />
-      </head>
+     <head>
+  {/* Material Symbols recomenda display=block para evitar texto no lugar dos ícones. */}
+  {/* eslint-disable-next-line @next/next/no-page-custom-font, @next/next/google-font-display */}
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&display=block"
+  />
+</head>
 
       <body className="min-h-full flex flex-col">
         {children}

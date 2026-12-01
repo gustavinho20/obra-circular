@@ -1,15 +1,30 @@
 "use client";
 /* eslint-disable @next/next/no-img-element */
+import Link from "next/link";
 
 export default function Home() {
   return (
     <div className="bg-surface font-body-md text-on-surface antialiased">
-<div className="fixed bottom-3 left-3 z-[60] max-w-[90vw] rounded-lg bg-white px-4 py-2 text-xs text-primary shadow-lg border border-primary/20" role="note">Demonstração: anúncios, perfis e indicadores fictícios. Contatos ainda indisponíveis.</div>
-<header className={"fixed top-0 left-0 right-0 z-50 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(21,128,61,0.06)]"}><div className={"h-20 max-w-[1280px] mx-auto px-gutter flex items-center justify-between gap-space-md"}><div className={"flex items-center gap-space-md shrink-0"}><div className={"flex items-center gap-space-sm"}><div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-green-700 text-white">
-  <span className="material-symbols-outlined text-[28px]">
-    recycling
-  </span>
-</div><div className={"flex flex-col"}><span className={"font-title-md text-title-md text-primary tracking-tight"}>Obra Circular</span><span className={"font-label-sm text-label-sm text-on-surface-variant font-normal"}>Do desperdício à oportunidade</span></div></div><div className={"hidden xl:flex items-center gap-space-xs bg-surface-container-low px-space-sm py-1 rounded-full text-on-surface-variant hover:bg-surface-container transition-colors cursor-pointer"}><span className={"material-symbols-outlined text-[16px] text-primary"}>location_on</span><span className={"font-label-md text-label-md text-on-surface font-semibold"}>Coxim, MS</span><span className={"material-symbols-outlined text-[14px] text-outline"}>keyboard_arrow_down</span></div></div><div className={"hidden lg:flex items-center flex-1 max-w-md mx-space-sm"}><div className={"relative w-full flex items-center bg-surface-container-low rounded-lg px-space-sm py-1.5 focus-within:bg-surface-container-lowest focus-within:shadow-[0_0_0_2px_#15803d]"}><span className={"material-symbols-outlined text-outline mr-space-xs text-[20px]"}>search</span><input className={"w-full bg-transparent border-0 outline-none font-body-md text-body-md text-on-surface placeholder:text-outline"} placeholder={"Buscar sobras, tijolos, telhas em Coxim..."} type={"text"} /><button className={"flex items-center gap-1 bg-surface-container-high px-space-xs py-1 rounded text-primary hover:bg-primary-container hover:text-on-primary-container transition-colors shrink-0"} title={"Busca inteligente por imagem"} type={"button"}><span className={"material-symbols-outlined text-[16px]"}>photo_camera</span><span className={"font-label-sm text-label-sm"}>IA</span></button></div></div><nav className={"hidden md:flex items-center gap-space-xs"} data-active-classes={"bg-primary-container text-on-primary font-semibold rounded-lg"}><a className={"px-space-sm py-1.5 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors"} data-path={"inicio"} href={"/"}>Início</a><a className={"px-space-sm py-1.5 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors"} data-path={"catalogo-de-materiais"} href={"/catalogo"}>Catálogo de Materiais</a><a className={"px-space-sm py-1.5 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors"} data-path={"painel-de-impacto"} href={"#"}>Painel de Impacto</a><a className={"px-space-sm py-1.5 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors"} data-path={"meus-anuncios"} href={"#"}>Meus Anúncios</a></nav><div className={"flex items-center gap-space-sm shrink-0"}><a className={"hidden sm:flex items-center gap-space-xs bg-primary-container hover:bg-primary text-on-primary px-space-md py-2 rounded-lg font-label-lg text-label-lg transition-all shadow-[0_4px_12px_rgba(21,128,61,0.2)]"} data-path={"novo-anuncio"} href={"/anunciar"}><span className={"material-symbols-outlined text-[18px]"}>add_circle</span><span>Anunciar Materiais</span></a><button aria-label={"Favoritos"} className={"relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors"} type={"button"}><span className={"material-symbols-outlined text-[22px]"}>favorite</span><span className={"absolute top-1.5 right-1.5 w-4 h-4 bg-secondary text-on-secondary rounded-full font-label-sm text-[10px] flex items-center justify-center font-bold"}>3</span></button><button aria-label={"Notificações"} className={"relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors"} type={"button"}><span className={"material-symbols-outlined text-[22px]"}>notifications</span><span className={"absolute top-2 right-2 w-2 h-2 bg-primary rounded-full"}></span></button><div className={"flex items-center gap-space-xs pl-space-xs cursor-pointer group"}><img alt={"Profile"} className={"w-8 h-8 rounded-full object-cover"} src={"https://lh3.googleusercontent.com/aida-public/AB6AXuCl_1JozoJXu1CfouowqdbTOq0cT9gQaxgc2BwnxwRyXYQ_iEnxQ0vb8w_pp5C4gqn_FPhFq7jkJKb7VzHDaXZ1pXcgeBCbPvvA0HX657e5-q8D2Lw6R3NpsxRodNlr6mVGKwfybiEnlWzLNZ4U4BVz94AIwchXnkQ60-w64bfWI0Ymfb3ZmXO2D5MYVza2rhYkchTcOjuFbQlqjtKjuzJbxWPSUBriUYjLehpieMc"} /><div className={"hidden 2xl:flex flex-col text-left"}><span className={"font-label-md text-label-md text-on-surface font-semibold leading-tight"}>Gabriel Souza</span><span className={"font-label-sm text-label-sm text-on-surface-variant"}>Arquiteto · Coxim</span></div></div></div></div></header><main className={"w-full pt-20 bg-surface min-h-[calc(100vh-20rem)]"}><div className={"flex flex-col w-full"}>
+<header className="sticky top-0 z-50 bg-surface-container-lowest/95 backdrop-blur-xl shadow-sm">
+  <div className="max-w-[1280px] mx-auto px-3 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+    <Link href="/" className="flex min-w-0 items-center gap-2">
+      <span className="material-symbols-outlined shrink-0 bg-green-700 text-white rounded-xl p-2 text-[28px]" aria-hidden="true">recycling</span>
+      <div className="min-w-0"><span className="block font-bold text-primary">Obra Circular</span><span className="hidden sm:block text-xs text-on-surface-variant">Do desperdício à oportunidade</span></div>
+    </Link>
+    <div className="flex items-center gap-2">
+      <Link href="/anunciar" className="flex items-center gap-1 rounded-lg bg-primary text-on-primary px-3 py-2 font-semibold text-sm"><span className="material-symbols-outlined" aria-hidden="true">add_circle</span><span>Anunciar</span></Link>
+      <Link href="/painel" aria-label="Minha conta" className="flex items-center gap-1 text-primary p-2"><span className="material-symbols-outlined" aria-hidden="true">account_circle</span><span className="hidden sm:inline">Minha conta</span></Link>
+    </div>
+    <nav aria-label="Navegação principal" className="w-full flex flex-wrap items-center gap-x-4 gap-y-2 text-sm font-semibold">
+      <Link href="/" aria-current="page" className="text-primary">Início</Link>
+      <Link href="/catalogo">Catálogo</Link>
+      <Link href="/identificar">Identificar com IA</Link>
+      <Link href="/impacto">Impacto</Link>
+      <Link href="/painel">Meus anúncios e favoritos</Link>
+      <span className="hidden lg:flex ml-auto items-center gap-1 text-on-surface-variant"><span className="material-symbols-outlined" aria-hidden="true">location_on</span>Coxim, MS</span>
+    </nav>
+  </div>
+</header><main className="w-full bg-surface min-h-[calc(100vh-20rem)]"><div className={"flex flex-col w-full"}>
 
 <section className={"relative w-full overflow-hidden bg-gradient-to-b from-surface via-surface-container-low/40 to-surface pb-space-xl"}>
 
@@ -28,7 +43,7 @@ export default function Home() {
 <span className={"font-label-sm text-label-sm text-primary uppercase tracking-wider font-bold"}>Iniciativa pioneira em Coxim · Mato Grosso do Sul</span>
 </div>
 
-<h1 className={"font-display-lg text-display-lg text-on-surface tracking-tight font-extrabold max-w-2xl"}>
+<h1 className={"font-display-lg text-3xl sm:text-5xl lg:text-display-lg text-on-surface tracking-tight font-extrabold max-w-2xl"}>
             Transforme sobras de obra em <span className={"text-primary underline decoration-primary-fixed decoration-wavy decoration-2"}>economia</span> e sustentabilidade real.
           </h1>
 
@@ -37,19 +52,19 @@ export default function Home() {
           </p>
 
 <div className={"flex flex-wrap items-center gap-space-sm pt-space-xs"}>
-<a className={"flex items-center gap-space-xs bg-primary hover:bg-primary-container text-on-primary px-space-lg py-3 rounded-lg font-label-lg text-label-lg shadow-md hover:shadow-lg transition-all group"} href={"/catalogo"}>
+<Link className={"flex items-center gap-space-xs bg-primary hover:bg-primary-container text-on-primary px-space-lg py-3 rounded-lg font-label-lg text-label-lg shadow-md hover:shadow-lg transition-all group"} href={"/catalogo"}>
   <span className={"material-symbols-outlined text-[20px]"}>search</span>
   <span>Encontrar Materiais em Coxim</span>
   <span className={"material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform"}>arrow_forward</span>
-</a>
+</Link>
 
-<a className={"flex items-center gap-space-xs bg-surface-container-lowest text-primary hover:bg-surface-container-high px-space-md py-3 rounded-lg font-label-lg text-label-lg shadow-sm transition-all"} href={"/anunciar"}>
+<Link className={"flex items-center gap-space-xs bg-surface-container-lowest text-primary hover:bg-surface-container-high px-space-md py-3 rounded-lg font-label-lg text-label-lg shadow-sm transition-all"} href={"/anunciar"}>
 <span className={"material-symbols-outlined text-[20px]"}>add_circle</span>
 <span>Anunciar Materiais Gratuitamente</span>
-</a>
+</Link>
 </div>
 
-<div className={"flex items-center gap-space-md pt-space-xs text-on-surface-variant"}>
+<div className={"flex flex-wrap items-center gap-space-md pt-space-xs text-on-surface-variant"}>
 <div className={"flex items-center gap-1 font-label-sm text-label-sm"}>
 <span className={"material-symbols-outlined text-primary text-[18px]"}>verified</span>
 <span>Anúncios gratuitos</span>
@@ -75,11 +90,11 @@ export default function Home() {
 <span className={"material-symbols-outlined text-[22px]"}>recycling</span>
 </div>
 <div className={"flex flex-col"}>
-<span className={"font-label-md text-label-md text-on-surface font-bold leading-tight"}>Última retirada concluída</span>
+<span className={"font-label-md text-label-md text-on-surface font-bold leading-tight"}>Exemplo de retirada (simulado)</span>
 <span className={"font-label-sm text-label-sm text-on-surface-variant"}>800 Tijolos ecológicos no Flávio Garcia</span>
 </div>
 </div>
-<span className={"font-label-sm text-label-sm bg-primary/10 text-primary font-bold px-2 py-1 rounded-md"}>Hoje</span>
+<span className={"font-label-sm text-label-sm bg-primary/10 text-primary font-bold px-2 py-1 rounded-md"}>Exemplo</span>
 </div>
 </div>
 
@@ -87,50 +102,14 @@ export default function Home() {
 <span className={"material-symbols-outlined text-secondary text-[24px]"}>savings</span>
 <div className={"flex flex-col"}>
 <span className={"font-headline-sm text-headline-sm text-on-surface leading-none font-bold"}>60%</span>
-<span className={"font-label-sm text-label-sm text-on-surface-variant"}>economia média local</span>
+<span className={"font-label-sm text-label-sm text-on-surface-variant"}>economia ilustrativa</span>
 </div>
 </div>
 </div>
 </div>
 
 <div className={"mt-space-lg bg-surface-container-lowest rounded-2xl shadow-xl p-space-md sm:p-space-lg"}>
-<form className={"grid grid-cols-1 md:grid-cols-12 gap-space-sm items-center"} onSubmit={(event) => event.preventDefault()}>
-
-<div className={"md:col-span-4 flex items-center gap-space-xs bg-surface-container-low px-space-sm py-2.5 rounded-lg"}>
-<span className={"material-symbols-outlined text-primary text-[20px] shrink-0"}>search</span>
-<input className={"w-full bg-transparent border-0 outline-none font-body-md text-body-md text-on-surface placeholder:text-outline"} placeholder={"Ex: Tijolo ecológico, telhas cerâmicas, porcelanato..."} type={"text"} />
-</div>
-
-<div className={"md:col-span-3 flex items-center gap-space-xs bg-surface-container-low px-space-sm py-2.5 rounded-lg"}>
-<span className={"material-symbols-outlined text-outline text-[20px] shrink-0"}>pin_drop</span>
-<select className={"w-full bg-transparent border-0 outline-none font-body-md text-body-md text-on-surface cursor-pointer"}>
-<option value={""}>Bairro em Coxim (Todos)</option>
-<option value={"centro"}>Centro</option>
-<option value={"flavio-garcia"}>Flávio Garcia</option>
-<option value={"silviolandia"}>Silviolândia</option>
-<option value={"piracema"}>Piracema</option>
-<option value={"senador"}>Senador Mourão</option>
-<option value={"senhor-divino"}>Senhor Divino</option>
-</select>
-</div>
-
-<div className={"md:col-span-2 flex items-center gap-space-xs bg-surface-container-low px-space-sm py-2.5 rounded-lg"}>
-<span className={"material-symbols-outlined text-outline text-[20px] shrink-0"}>swap_horiz</span>
-<select className={"w-full bg-transparent border-0 outline-none font-body-md text-body-md text-on-surface cursor-pointer"}>
-<option value={"todos"}>Modalidade: Todas</option>
-<option value={"venda"}>Venda com Desconto</option>
-<option value={"troca"}>Troca por Material</option>
-<option value={"doacao"}>Doação Gratuita</option>
-</select>
-</div>
-
-<div className={"md:col-span-3"}>
-<button className={"w-full flex items-center justify-center gap-space-xs bg-primary hover:bg-primary-container text-on-primary py-2.5 px-space-md rounded-lg font-label-lg text-label-lg shadow-sm transition-all"} type={"button"}>
-<span className={"material-symbols-outlined text-[20px]"}>explore</span>
-<span>Buscar no mapa local</span>
-</button>
-</div>
-</form>
+<div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3"><div><h2 className="font-bold text-primary">Encontre materiais disponíveis</h2><p className="text-sm text-on-surface-variant">Pesquise por material, bairro e modalidade no catálogo.</p></div><Link href="/catalogo" className="bg-primary text-on-primary px-4 py-3 rounded-lg font-semibold">Buscar no catálogo</Link></div>
 </div>
 </div>
 </section>
@@ -144,26 +123,26 @@ export default function Home() {
 <div className={"lg:col-span-7 flex flex-col gap-space-sm"}>
 <div className={"inline-flex items-center gap-space-xs bg-on-primary/15 backdrop-blur-md px-3 py-1 rounded-full w-fit"}>
 <span className={"material-symbols-outlined text-primary-fixed text-[18px]"}>psychology</span>
-<span className={"font-label-sm text-label-sm text-primary-fixed uppercase tracking-wider font-bold"}>Em Breve · Tecnologia Verde do Pantanal</span>
+<span className={"font-label-sm text-label-sm text-primary-fixed uppercase tracking-wider font-bold"}>Tecnologia Verde do Pantanal</span>
 </div>
 <h2 className={"font-headline-lg text-headline-lg text-on-primary font-bold tracking-tight"}>
               Identificação Inteligente por Foto (IA)
             </h2>
 <p className={"font-body-md text-body-md text-on-primary-container max-w-xl"}>
-              Tire uma foto do excedente na sua obra e nossa IA detecta dimensões estimadas, classificação do material, estado de conservação e sugere o preço justo e categoria automática em segundos.
+              Envie uma foto e receba sugestões de título, descrição e categoria. Revise as informações antes de publicar. A IA não certifica a segurança do material.
             </p>
 <div className={"flex flex-wrap items-center gap-space-md pt-space-xs"}>
 <div className={"flex items-center gap-2"}>
-<span className={"material-symbols-outlined text-primary-fixed text-[20px]"}>straighten</span>
-<span className={"font-label-sm text-label-sm text-on-primary"}>Cálculo de volume &amp; peso</span>
+<span className={"material-symbols-outlined text-primary-fixed text-[20px]"}>visibility</span>
+<span className={"font-label-sm text-label-sm text-on-primary"}>Características visíveis</span>
 </div>
 <div className={"flex items-center gap-2"}>
-<span className={"material-symbols-outlined text-primary-fixed text-[20px]"}>price_check</span>
-<span className={"font-label-sm text-label-sm text-on-primary"}>Estimativa de tabela regional</span>
+<span className={"material-symbols-outlined text-primary-fixed text-[20px]"}>category</span>
+<span className={"font-label-sm text-label-sm text-on-primary"}>Sugestão de categoria</span>
 </div>
 <div className={"flex items-center gap-2"}>
-<span className={"material-symbols-outlined text-primary-fixed text-[20px]"}>co2</span>
-<span className={"font-label-sm text-label-sm text-on-primary"}>Previsão de CO₂ poupado</span>
+<span className={"material-symbols-outlined text-primary-fixed text-[20px]"}>recycling</span>
+<span className={"font-label-sm text-label-sm text-on-primary"}>Possibilidades de reaproveitamento</span>
 </div>
 </div>
 </div>
@@ -173,12 +152,12 @@ export default function Home() {
 <div className={"w-16 h-16 rounded-full bg-primary-fixed/20 flex items-center justify-center mb-space-sm group-hover:scale-105 transition-transform"}>
 <span className={"material-symbols-outlined text-primary-fixed text-[32px]"}>photo_camera</span>
 </div>
-<span className={"font-title-md text-title-md text-on-primary font-bold"}>Arraste uma foto da sobra de obra</span>
-<span className={"font-body-md text-body-md text-on-primary-container mt-1"}>ou clique para testar com amostras de Coxim</span>
-<button className={"mt-space-md flex items-center gap-space-xs bg-surface-container-lowest text-primary px-space-md py-2.5 rounded-lg font-label-lg text-label-lg shadow-md hover:bg-surface-bright transition-all"} type={"button"}>
+<span className={"font-title-md text-title-md text-on-primary font-bold"}>Identifique uma sobra de obra</span>
+<span className={"font-body-md text-body-md text-on-primary-container mt-1"}>Abra a ferramenta e selecione uma fotografia</span>
+<Link className={"mt-space-md flex items-center gap-space-xs bg-surface-container-lowest text-primary px-space-md py-2.5 rounded-lg font-label-lg text-label-lg shadow-md hover:bg-surface-bright transition-all"} href="/identificar">
 <span className={"material-symbols-outlined text-[18px]"}>smart_toy</span>
 <span>Experimentar demonstração beta da IA</span>
-</button>
+</Link>
 </div>
 </div>
 </div>
@@ -192,63 +171,63 @@ export default function Home() {
 <div className={"flex flex-col sm:flex-row sm:items-end justify-between gap-space-sm"}>
 <div className={"flex flex-col gap-1"}>
 <span className={"font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider"}>Demanda e Oferta Regional</span>
-<h2 className={"font-headline-lg text-headline-lg text-on-surface font-bold tracking-tight"}>Categorias Populares em Coxim</h2>
+<h2 className={"font-headline-lg text-headline-lg text-on-surface font-bold tracking-tight"}>Categorias de materiais em Coxim</h2>
 </div>
-<a className={"flex items-center gap-1 font-label-lg text-label-lg text-primary hover:text-primary-container font-semibold"} href={"#todas-categorias"}>
-<span>Ver todas as 14 categorias</span>
+<Link className={"flex items-center gap-1 font-label-lg text-label-lg text-primary hover:text-primary-container font-semibold"} href={"/catalogo"}>
+<span>Ver categorias no catálogo</span>
 <span className={"material-symbols-outlined text-[18px]"}>arrow_forward</span>
-</a>
+</Link>
 </div>
 
-<div className={"grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-space-sm"}>
+<div className={"grid grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-space-sm"}>
 
-<a className={"group bg-surface-container-lowest hover:bg-surface-container-low p-space-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col items-center text-center gap-space-xs"} href={"#"}>
+<Link className={"group bg-surface-container-lowest hover:bg-surface-container-low p-space-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col items-center text-center gap-space-xs"} href={"/catalogo"}>
 <div className={"w-14 h-14 rounded-full bg-secondary-fixed/50 flex items-center justify-center text-secondary group-hover:scale-110 transition-transform"}>
 <span className={"material-symbols-outlined text-[28px]"}>handyman</span>
 </div>
 <span className={"font-title-md text-title-md text-on-surface font-bold mt-1"}>Tijolos &amp; Blocos</span>
-<span className={"font-label-sm text-label-sm text-primary bg-primary/10 px-2 py-0.5 rounded-full font-semibold"}>34 lotes ativos</span>
-</a>
+<span className={"font-label-sm text-label-sm text-primary bg-primary/10 px-2 py-0.5 rounded-full font-semibold"}>34 lotes (exemplo)</span>
+</Link>
 
-<a className={"group bg-surface-container-lowest hover:bg-surface-container-low p-space-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col items-center text-center gap-space-xs"} href={"#"}>
+<Link className={"group bg-surface-container-lowest hover:bg-surface-container-low p-space-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col items-center text-center gap-space-xs"} href={"/catalogo"}>
 <div className={"w-14 h-14 rounded-full bg-secondary-fixed/50 flex items-center justify-center text-secondary group-hover:scale-110 transition-transform"}>
 <span className={"material-symbols-outlined text-[28px]"}>roofing</span>
 </div>
 <span className={"font-title-md text-title-md text-on-surface font-bold mt-1"}>Telhas &amp; Coberturas</span>
-<span className={"font-label-sm text-label-sm text-primary bg-primary/10 px-2 py-0.5 rounded-full font-semibold"}>19 lotes ativos</span>
-</a>
+<span className={"font-label-sm text-label-sm text-primary bg-primary/10 px-2 py-0.5 rounded-full font-semibold"}>19 lotes (exemplo)</span>
+</Link>
 
-<a className={"group bg-surface-container-lowest hover:bg-surface-container-low p-space-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col items-center text-center gap-space-xs"} href={"#"}>
+<Link className={"group bg-surface-container-lowest hover:bg-surface-container-low p-space-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col items-center text-center gap-space-xs"} href={"/catalogo"}>
 <div className={"w-14 h-14 rounded-full bg-secondary-fixed/50 flex items-center justify-center text-secondary group-hover:scale-110 transition-transform"}>
 <span className={"material-symbols-outlined text-[28px]"}>forest</span>
 </div>
 <span className={"font-title-md text-title-md text-on-surface font-bold mt-1"}>Madeiras &amp; Vigas</span>
-<span className={"font-label-sm text-label-sm text-primary bg-primary/10 px-2 py-0.5 rounded-full font-semibold"}>12 lotes ativos</span>
-</a>
+<span className={"font-label-sm text-label-sm text-primary bg-primary/10 px-2 py-0.5 rounded-full font-semibold"}>12 lotes (exemplo)</span>
+</Link>
 
-<a className={"group bg-surface-container-lowest hover:bg-surface-container-low p-space-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col items-center text-center gap-space-xs"} href={"#"}>
+<Link className={"group bg-surface-container-lowest hover:bg-surface-container-low p-space-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col items-center text-center gap-space-xs"} href={"/catalogo"}>
 <div className={"w-14 h-14 rounded-full bg-primary-fixed/50 flex items-center justify-center text-primary group-hover:scale-110 transition-transform"}>
 <span className={"material-symbols-outlined text-[28px]"}>grid_view</span>
 </div>
 <span className={"font-title-md text-title-md text-on-surface font-bold mt-1"}>Pisos &amp; Revestimentos</span>
-<span className={"font-label-sm text-label-sm text-primary bg-primary/10 px-2 py-0.5 rounded-full font-semibold"}>28 lotes ativos</span>
-</a>
+<span className={"font-label-sm text-label-sm text-primary bg-primary/10 px-2 py-0.5 rounded-full font-semibold"}>28 lotes (exemplo)</span>
+</Link>
 
-<a className={"group bg-surface-container-lowest hover:bg-surface-container-low p-space-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col items-center text-center gap-space-xs"} href={"#"}>
+<Link className={"group bg-surface-container-lowest hover:bg-surface-container-low p-space-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col items-center text-center gap-space-xs"} href={"/catalogo"}>
 <div className={"w-14 h-14 rounded-full bg-primary-fixed/50 flex items-center justify-center text-primary group-hover:scale-110 transition-transform"}>
 <span className={"material-symbols-outlined text-[28px]"}>door_front</span>
 </div>
 <span className={"font-title-md text-title-md text-on-surface font-bold mt-1"}>Portas &amp; Janelas</span>
-<span className={"font-label-sm text-label-sm text-primary bg-primary/10 px-2 py-0.5 rounded-full font-semibold"}>15 lotes ativos</span>
-</a>
+<span className={"font-label-sm text-label-sm text-primary bg-primary/10 px-2 py-0.5 rounded-full font-semibold"}>15 lotes (exemplo)</span>
+</Link>
 
-<a className={"group bg-surface-container-lowest hover:bg-surface-container-low p-space-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col items-center text-center gap-space-xs"} href={"#"}>
+<Link className={"group bg-surface-container-lowest hover:bg-surface-container-low p-space-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col items-center text-center gap-space-xs"} href={"/catalogo"}>
 <div className={"w-14 h-14 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface group-hover:scale-110 transition-transform"}>
 <span className={"material-symbols-outlined text-[28px]"}>plumbing</span>
 </div>
-<span className={"font-title-md text-title-md text-on-surface font-bold mt-1"}>Metais &amp; Tubos</span>
-<span className={"font-label-sm text-label-sm text-primary bg-primary/10 px-2 py-0.5 rounded-full font-semibold"}>22 lotes ativos</span>
-</a>
+<span className={"font-title-md text-title-md text-on-surface font-bold mt-1"}>Outros Materiais</span>
+<span className={"font-label-sm text-label-sm text-primary bg-primary/10 px-2 py-0.5 rounded-full font-semibold"}>22 lotes (exemplo)</span>
+</Link>
 </div>
 </div>
 </section>
@@ -259,18 +238,14 @@ export default function Home() {
 <div className={"flex flex-col md:flex-row md:items-end justify-between gap-space-md"}>
 <div className={"flex flex-col gap-1"}>
 <span className={"font-label-sm text-label-sm text-secondary uppercase font-bold tracking-wider"}>Negociação Direta · Coxim</span>
-<h2 className={"font-headline-lg text-headline-lg text-on-surface font-bold tracking-tight"}>Oportunidades Recentes em Coxim - MS</h2>
-<p className={"font-body-md text-body-md text-on-surface-variant"}>Materiais inspecionados visualmente, disponíveis para retirada imediata sem intermediários.</p>
+<h2 className={"font-headline-lg text-headline-lg text-on-surface font-bold tracking-tight"}>Exemplos de oportunidades em Coxim - MS</h2>
+<p className={"font-body-md text-body-md text-on-surface-variant"}>Anúncios fictícios para demonstrar a plataforma. Consulte o catálogo para ver os anúncios cadastrados.</p>
 </div>
 
-<div className={"flex items-center gap-1 bg-surface-container-lowest p-1 rounded-xl shadow-sm shrink-0"}>
-<button className={"px-space-sm py-1.5 rounded-lg bg-primary text-on-primary font-label-md text-label-md font-semibold"} type={"button"}>Recentes</button>
-<button className={"px-space-sm py-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container font-label-md text-label-md"} type={"button"}>Doações (Grátis)</button>
-<button className={"px-space-sm py-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container font-label-md text-label-md"} type={"button"}>Trocas</button>
-</div>
+<Link href="/catalogo" className="text-primary font-semibold underline">Ver catálogo e filtros</Link>
 </div>
 
-<div className={"grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md"}>
+<div className={"grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-space-md"}>
 
 <div className={"bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col overflow-hidden group"}>
 <div className={"relative h-48 w-full overflow-hidden"}>
@@ -494,9 +469,9 @@ export default function Home() {
 <span className={"font-body-md text-body-md text-on-surface-variant"}>Libere espaço no seu canteiro e recupere parte do investimento.</span>
 </div>
 </div>
-<a className={"bg-primary hover:bg-primary-container text-on-primary px-space-lg py-2.5 rounded-lg font-label-lg text-label-lg shadow-sm whitespace-nowrap transition-colors"} href={"/anunciar"}>
+<Link className={"bg-primary hover:bg-primary-container text-on-primary px-space-lg py-2.5 rounded-lg font-label-lg text-label-lg shadow-sm whitespace-nowrap transition-colors"} href={"/anunciar"}>
           Cadastrar Sobra Agora
-        </a>
+        </Link>
 </div>
 </div>
 </section>
@@ -508,22 +483,22 @@ export default function Home() {
 <div className={"flex flex-col gap-1 max-w-xl"}>
 <div className={"inline-flex items-center gap-1 text-primary font-label-sm text-label-sm font-bold uppercase tracking-wider"}>
 <span className={"material-symbols-outlined text-[16px]"}>monitoring</span>
-<span>Painel de Descarbonização Municipal</span>
+<span>Indicadores demonstrativos</span>
 </div>
 <h2 className={"font-headline-lg text-headline-lg text-on-surface font-bold tracking-tight"}>
-              Impacto Coletivo Gerado em Coxim
+              Exemplo de impacto coletivo em Coxim
             </h2>
 <p className={"font-body-md text-body-md text-on-surface-variant"}>
-              Cada transação na plataforma evita deposição irregular de entulho e alivia a pegada de carbono da construção civil no Mato Grosso do Sul.
+              Os números abaixo são fictícios e ilustram uma possibilidade de impacto, não resultados medidos. Consulte o painel para os registros da plataforma.
             </p>
 </div>
-<a className={"flex items-center gap-space-xs bg-surface-container-low hover:bg-surface-container-high text-primary px-space-md py-2.5 rounded-lg font-label-lg text-label-lg font-semibold transition-colors shrink-0"} data-path={"painel-de-impacto"} href={"#"}>
+<Link className={"flex items-center gap-space-xs bg-surface-container-low hover:bg-surface-container-high text-primary px-space-md py-2.5 rounded-lg font-label-lg text-label-lg font-semibold transition-colors shrink-0"} data-path={"painel-de-impacto"} href={"/impacto"}>
 <span>Acessar Painel de Impacto Completo</span>
 <span className={"material-symbols-outlined text-[18px]"}>arrow_forward</span>
-</a>
+</Link>
 </div>
 
-<div className={"grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-space-md items-center"}>
+<div className={"grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-space-md items-center"}>
 
 <div className={"bg-surface-container-low p-space-md rounded-xl flex flex-col gap-1"}>
 <div className={"flex items-center justify-between"}>
@@ -531,7 +506,7 @@ export default function Home() {
 <span className={"material-symbols-outlined text-primary text-[24px]"}>delete_sweep</span>
 </div>
 <span className={"font-display-lg text-[36px] text-primary font-extrabold leading-tight"}>14.8 <span className={"font-headline-sm text-headline-sm"}>ton</span></span>
-<span className={"font-label-sm text-label-sm text-on-surface-variant"}>Materiais que não foram parar em lixões</span>
+<span className={"font-label-sm text-label-sm text-on-surface-variant"}>Quantidade hipotética de materiais</span>
 </div>
 
 <div className={"bg-surface-container-low p-space-md rounded-xl flex flex-col gap-1"}>
@@ -540,16 +515,16 @@ export default function Home() {
 <span className={"material-symbols-outlined text-secondary text-[24px]"}>payments</span>
 </div>
 <span className={"font-display-lg text-[36px] text-secondary font-extrabold leading-tight"}>R$ 42.500</span>
-<span className={"font-label-sm text-label-sm text-on-surface-variant"}>Poupados por famílias e mestres de obra</span>
+<span className={"font-label-sm text-label-sm text-on-surface-variant"}>Economia hipotética</span>
 </div>
 
 <div className={"bg-surface-container-low p-space-md rounded-xl flex flex-col gap-1"}>
 <div className={"flex items-center justify-between"}>
-<span className={"font-label-sm text-label-sm text-on-surface-variant font-semibold"}>Árvores Preservadas</span>
+<span className={"font-label-sm text-label-sm text-on-surface-variant font-semibold"}>Árvores (exemplo fictício)</span>
 <span className={"material-symbols-outlined text-tertiary text-[24px]"}>park</span>
 </div>
 <span className={"font-display-lg text-[36px] text-tertiary font-extrabold leading-tight"}>182 <span className={"font-headline-sm text-headline-sm"}>unid.</span></span>
-<span className={"font-label-sm text-label-sm text-on-surface-variant"}>Equivalência de emissões de CO₂ evitadas</span>
+<span className={"font-label-sm text-label-sm text-on-surface-variant"}>Exemplo fictício, sem cálculo validado</span>
 </div>
 
 <div className={"bg-primary/5 p-space-md rounded-xl flex items-center gap-space-sm"}>
@@ -563,7 +538,7 @@ export default function Home() {
 </div>
 </div>
 <div className={"flex flex-col"}>
-<span className={"font-label-md text-label-md text-on-surface font-bold leading-snug"}>Meta Circular 2025</span>
+<span className={"font-label-md text-label-md text-on-surface font-bold leading-snug"}>Meta circular ilustrativa</span>
 <span className={"font-label-sm text-label-sm text-on-surface-variant"}>14.8 de 20 toneladas estimadas para o 1º semestre</span>
 </div>
 </div>
@@ -575,7 +550,7 @@ export default function Home() {
   <span className="material-symbols-outlined text-[28px]">
     recycling
   </span>
-</div><span className={"font-headline-sm text-headline-sm text-primary font-bold"}>Obra Circular</span></div><p className={"font-body-md text-body-md text-on-surface-variant max-w-md"}>Pioneirismo em economia circular para a construção civil de Coxim e Bacia do Alto Taquari. Transformando sobras construtivas em novas oportunidades econômicas e preservando os recursos naturais pantaneiros.</p><div className={"flex items-center gap-space-xs bg-surface-container px-space-sm py-1.5 rounded-lg w-fit mt-space-xs"}><span className={"material-symbols-outlined text-primary text-[18px]"}>verified_user</span><span className={"font-label-sm text-label-sm text-on-surface font-semibold"}>Proposta de economia circular local</span></div></div><div className={"flex flex-col gap-space-sm"}><span className={"font-label-lg text-label-lg text-on-surface font-bold"}>Categorias em Destaque</span><ul className={"flex flex-col gap-space-xs font-body-md text-body-md text-on-surface-variant"}><li><a className={"hover:text-primary transition-colors"} href={"#"}>Tijolos &amp; Alvenaria</a></li><li><a className={"hover:text-primary transition-colors"} href={"#"}>Telhas &amp; Coberturas</a></li><li><a className={"hover:text-primary transition-colors"} href={"#"}>Madeiras de Reuso</a></li><li><a className={"hover:text-primary transition-colors"} href={"#"}>Pisos &amp; Revestimentos</a></li><li><a className={"hover:text-primary transition-colors"} href={"#"}>Portas &amp; Esquadrias</a></li></ul></div><div className={"flex flex-col gap-space-sm"}><span className={"font-label-lg text-label-lg text-on-surface font-bold"}>Plataforma</span><ul className={"flex flex-col gap-space-xs font-body-md text-body-md text-on-surface-variant"}><li><a className={"hover:text-primary transition-colors"} href={"#"}>Catálogo de Materiais</a></li><li><a className={"hover:text-primary transition-colors"} href={"#"}>Painel de Descarbonização</a></li><li><a className={"hover:text-primary transition-colors"} href={"#"}>Regulamentação de Descarte</a></li><li><a className={"hover:text-primary transition-colors"} href={"#"}>Termos de Doação e Venda</a></li><li><a className={"hover:text-primary transition-colors"} href={"#"}>Guia do Construtor Consciente</a></li></ul></div><div className={"flex flex-col gap-space-sm"}><span className={"font-label-lg text-label-lg text-on-surface font-bold"}>Central de Apoio</span><p className={"font-body-md text-body-md text-on-surface-variant"}>Dúvidas sobre coleta, triagem ou anúncio de lotes em Coxim, MS:</p><span className={"flex items-center gap-space-xs bg-surface-container-lowest text-primary px-space-sm py-2 rounded-lg font-label-lg text-label-lg hover:bg-surface-container-high transition-colors shadow-[0_1px_3px_rgba(15,23,42,0.04)]"} title={"Contato indisponível nesta demonstração"} aria-disabled={"true"}><span className={"material-symbols-outlined text-[20px]"}>chat</span><span>Contato a configurar</span></span><span className={"font-label-sm text-label-sm text-outline"}>Canal ainda não disponível</span></div></div><div className={"pt-space-md flex flex-col sm:flex-row items-center justify-between gap-space-sm text-on-surface-variant font-label-sm text-label-sm"}><p>© 2026 Obra Circular · Coxim / Mato Grosso do Sul. Todos os direitos reservados.</p><div className={"flex items-center gap-space-md"}><a className={"hover:text-primary transition-colors"} href={"#"}>Privacidade</a><a className={"hover:text-primary transition-colors"} href={"#"}>Termos de Uso</a><a className={"hover:text-primary transition-colors"} href={"#"}>Segurança Ambiental</a></div></div></div></footer>
+</div><span className={"font-headline-sm text-headline-sm text-primary font-bold"}>Obra Circular</span></div><p className={"font-body-md text-body-md text-on-surface-variant max-w-md"}>Pioneirismo em economia circular para a construção civil de Coxim e Bacia do Alto Taquari. Transformando sobras construtivas em novas oportunidades econômicas e preservando os recursos naturais pantaneiros.</p><div className={"flex items-center gap-space-xs bg-surface-container px-space-sm py-1.5 rounded-lg w-fit mt-space-xs"}><span className={"material-symbols-outlined text-primary text-[18px]"}>verified_user</span><span className={"font-label-sm text-label-sm text-on-surface font-semibold"}>Proposta de economia circular local</span></div></div><div className={"flex flex-col gap-space-sm"}><span className={"font-label-lg text-label-lg text-on-surface font-bold"}>Categorias em Destaque</span><ul className={"flex flex-col gap-space-xs font-body-md text-body-md text-on-surface-variant"}><li><span className={"hover:text-primary transition-colors"} aria-disabled="true">Tijolos &amp; Alvenaria</span></li><li><span className={"hover:text-primary transition-colors"} aria-disabled="true">Telhas &amp; Coberturas</span></li><li><span className={"hover:text-primary transition-colors"} aria-disabled="true">Madeiras de Reuso</span></li><li><span className={"hover:text-primary transition-colors"} aria-disabled="true">Pisos &amp; Revestimentos</span></li><li><span className={"hover:text-primary transition-colors"} aria-disabled="true">Portas &amp; Esquadrias</span></li></ul></div><div className={"flex flex-col gap-space-sm"}><span className={"font-label-lg text-label-lg text-on-surface font-bold"}>Plataforma</span><ul className={"flex flex-col gap-space-xs font-body-md text-body-md text-on-surface-variant"}><li><Link className={"hover:text-primary transition-colors"} href={"/catalogo"}>Catálogo de Materiais</Link></li><li><Link className={"hover:text-primary transition-colors"} href={"/impacto"}>Painel de Impacto</Link></li><li><span className={"hover:text-primary transition-colors"} aria-disabled="true">Regulamentação de Descarte</span></li><li><span className={"hover:text-primary transition-colors"} aria-disabled="true">Termos de Doação e Venda</span></li><li><span className={"hover:text-primary transition-colors"} aria-disabled="true">Guia do Construtor Consciente</span></li></ul></div><div className={"flex flex-col gap-space-sm"}><span className={"font-label-lg text-label-lg text-on-surface font-bold"}>Central de Apoio</span><p className={"font-body-md text-body-md text-on-surface-variant"}>Dúvidas sobre coleta, triagem ou anúncio de lotes em Coxim, MS:</p><span className={"flex items-center gap-space-xs bg-surface-container-lowest text-primary px-space-sm py-2 rounded-lg font-label-lg text-label-lg hover:bg-surface-container-high transition-colors shadow-[0_1px_3px_rgba(15,23,42,0.04)]"} title={"Contato indisponível nesta demonstração"} aria-disabled={"true"}><span className={"material-symbols-outlined text-[20px]"}>chat</span><span>Contato a configurar</span></span><span className={"font-label-sm text-label-sm text-outline"}>Canal ainda não disponível</span></div></div><div className={"pt-space-md flex flex-col sm:flex-row items-center justify-between gap-space-sm text-on-surface-variant font-label-sm text-label-sm"}><p>© 2026 Obra Circular · Coxim / Mato Grosso do Sul. Todos os direitos reservados.</p><div className={"flex items-center gap-space-md"}><span className={"hover:text-primary transition-colors"} aria-disabled="true">Privacidade</span><span className={"hover:text-primary transition-colors"} aria-disabled="true">Termos de Uso</span><span className={"hover:text-primary transition-colors"} aria-disabled="true">Segurança Ambiental</span></div></div></div></footer>
     </div>
   );
 }
